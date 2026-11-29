@@ -21,16 +21,3 @@ Stauffer, S., *et al.* (2021). [How many replicates to accurately estimate fish 
 
 Keggin, T. (2017).[Population genomics of two deep sea sharks: *Centroselachus crepidater* and *Deania calcea*.](https://etheses.durham.ac.uk/id/eprint/12350/1/Population_genomics_of_two_deep_sea_sharks.pdf) Durham University.
 
-### Talks
-
-INTECOL
-
-EAWAG/WSL Biodiversity Day
-
-WSL Audit thing
-
-EAWAG Seminar
-
-Canaries workshop
-
-CSIRO workshop
