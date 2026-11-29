@@ -47,11 +47,7 @@ Conor Waldock
 ::: content-bubble
 ## The Emergence of Biodiveristy
 
-Global biodiversity patterns are weird, wonderful, and complex - emerging from the seemingly infinite component parts of every biological being on Earth.
-
-![](images/gen_org_scale.png)
-
-Understanding how this happens is a daunting task! But something we must tackle if we are to sustainably co-exist on this planet.
+Global biodiversity patterns are weird, wonderful, and complex - emerging from the seemingly infinite component parts of every biological being on Earth. Understanding how this happens is a daunting task, but something we must tackle if we are to sustainably co-exist on this planet.
 
 A step along the path from small to big is how patterns of species diversity (the number of species and their evolutionary richness) are created from the actions of individuals and populations living their lives within them.
 
