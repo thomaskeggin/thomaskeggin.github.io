@@ -5,7 +5,8 @@ project:
     - files/Thomas_Keggin_CV.pdf
 
 website:
-  title: "Thomas Keggin"
+  title: "Thomas Keggin"  
+  favicon: images/favicon.png
   navbar:
     right:
       - href: index.qmd

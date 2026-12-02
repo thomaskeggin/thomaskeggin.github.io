@@ -1,47 +1,32 @@
 ---
 title: "Projects"
+bibliography: references.bib
 ---
 
 ::: content-bubble
 ## Tropical Fishes and Climate Change
 
-The global climate is changing, and it remains unclear as to how species will respond to their changing environment. Will they:
+The global climate is changing, and it remains unclear as to how species will respond to their changing environment. Will they move? Adapt? Die?
 
-- Move?
-- Adapt?
-- Die?
+To understand more, we explored potential movement and adaptive scenarios up until 2100 under the "business as usual" climate projection [@calvin2023], where fish species underwent varying levels of: adaptation to temperature, and dispersal and genetic exchange between reefs.
 
-We explored potential scenarios up until 2100 under the CMIP6 RCP8.5 climate projection, where species undergo varying levels of:
-
-- local adaptation,
-- dispersal,
-- and gene flow;
-
-to gain a better understanding of how they might adapt to the changing environment, track suitable conditions, do both, or fail to do either.
+This gave us a better understanding of how they might adapt to the changing environment, track suitable conditions, do both, or fail to do either.
 
 ![](images/gen_future.jpg)
 
-All responses are possible, depending on the characteristics of each species. By exploring these hypotheticals, we improve our understanding of, and methods for, modelling global biodiveristy responses to climate change.
+All responses are possible, depending on the characteristics of each species. By exploring these hypothetical scenarios, we improve our understanding of, and methods for, modelling global biodiveristy responses to climate change.
 
-Read the full story:
+Check out our preprint:
 
 Keggin, T., *et al.* (2026). [Unexpected global biodiversity responses to climate change arise from complex adaptation, seascape, and dispersal dynamics](https://doi.org/10.64898/2026.03.03.707980). (p. 2026.03.03.707980). bioRxiv.
 
 ### The Team
 
-Thomas Keggin\
-Alexander Skeels\
-Oskar Hagen\
-Carlos Melián\
-Conor Waldock
-
-### Glossary
-
-***Local adaptation***: the complex phenomenon where species change to become more suited to (in this case) their environment.
-
-***Dispersal***: the movement of species across their environment.
-
-***Gene flow**:* the exchange of genetic material between populations.
+**Thomas Keggin**; *EAWAG, Switzerland*\
+**Alexander Skeels**; *Australian National University, Australia*\
+**Oskar Hagen**; *Goethe University Frankfurt and Senckenberg Biodiversity and Climate Research Centre, Germany*\
+**Carlos Melián**; *EAWAG, Switzerland*\
+**Conor Waldock**; *Trinity College Dublin, Ireland*
 :::
 
 ::: content-bubble
@@ -69,13 +54,13 @@ Keggin, T., *et al.* (2023). [Diversity across organisational scale emerges thro
 
 ### The Team
 
-Thomas Keggin\
-Conor Waldock\
-Alexander Skeels\
-Oskar Hagen\
-Camille Albouy\
-Stephanie Manel\
-Loïc Pellissier
+**Thomas Keggin**; *ETH Zurich and WSL, Switzerland*\
+**Conor Waldock**; *ETH Zurich and WSL, Switzerland*\
+**Alexander Skeels**; *ETH Zurich and WSL, Switzerland*\
+**Oskar Hagen**; *ETH Zurich and WSL, Switzerland*\
+**Camille Albouy**; *ETH Zurich and WSL, Switzerland*\
+**Stephanie Manel**; *EPHE and CEFE/CNRS, France*\
+**Loïc Pellissier**; *ETH Zurich and WSL, Switzerland*
 
 ### Glossary
 
@@ -85,3 +70,5 @@ Loïc Pellissier
 
 ***Speciation***: the complex phenomenon where some individuals within a species are no longer able to successfully reproduce with the rest, forming a their own isolated group, or species.
 :::
+
+## References

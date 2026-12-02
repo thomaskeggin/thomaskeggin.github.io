@@ -26,7 +26,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -36,6 +55,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./images/favicon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -135,13 +155,13 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#tropical-fishes-and-climate-change" id="toc-tropical-fishes-and-climate-change" class="nav-link active" data-scroll-target="#tropical-fishes-and-climate-change">Tropical Fishes and Climate Change</a>
   <ul class="collapse">
   <li><a href="#the-team" id="toc-the-team" class="nav-link" data-scroll-target="#the-team">The Team</a></li>
-  <li><a href="#glossary" id="toc-glossary" class="nav-link" data-scroll-target="#glossary">Glossary</a></li>
   </ul></li>
   <li><a href="#the-emergence-of-biodiveristy" id="toc-the-emergence-of-biodiveristy" class="nav-link" data-scroll-target="#the-emergence-of-biodiveristy">The Emergence of Biodiveristy</a>
   <ul class="collapse">
   <li><a href="#the-team-1" id="toc-the-team-1" class="nav-link" data-scroll-target="#the-team-1">The Team</a></li>
-  <li><a href="#glossary-1" id="toc-glossary-1" class="nav-link" data-scroll-target="#glossary-1">Glossary</a></li>
+  <li><a href="#glossary" id="toc-glossary" class="nav-link" data-scroll-target="#glossary">Glossary</a></li>
   </ul></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
   </ul>
 </nav>
     </div>
@@ -169,36 +189,20 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="tropical-fishes-and-climate-change" class="level2 content-bubble">
 <h2 class="anchored" data-anchor-id="tropical-fishes-and-climate-change">Tropical Fishes and Climate Change</h2>
-<p>The global climate is changing, and it remains unclear as to how species will respond to their changing environment. Will they:</p>
-<ul>
-<li>Move?</li>
-<li>Adapt?</li>
-<li>Die?</li>
-</ul>
-<p>We explored potential scenarios up until 2100 under the CMIP6 RCP8.5 climate projection, where species undergo varying levels of:</p>
-<ul>
-<li>local adaptation,</li>
-<li>dispersal,</li>
-<li>and gene flow;</li>
-</ul>
-<p>to gain a better understanding of how they might adapt to the changing environment, track suitable conditions, do both, or fail to do either.</p>
+<p>The global climate is changing, and it remains unclear as to how species will respond to their changing environment. Will they move? Adapt? Die?</p>
+<p>To understand more, we explored potential movement and adaptive scenarios up until 2100 under the “business as usual” climate projection <span class="citation" data-cites="calvin2023">(<a href="#ref-calvin2023" role="doc-biblioref">Calvin et al. 2023</a>)</span>, where fish species underwent varying levels of: adaptation to temperature, and dispersal and genetic exchange between reefs.</p>
+<p>This gave us a better understanding of how they might adapt to the changing environment, track suitable conditions, do both, or fail to do either.</p>
 <p><img src="images/gen_future.jpg" class="img-fluid"></p>
-<p>All responses are possible, depending on the characteristics of each species. By exploring these hypotheticals, we improve our understanding of, and methods for, modelling global biodiveristy responses to climate change.</p>
-<p>Read the full story:</p>
+<p>All responses are possible, depending on the characteristics of each species. By exploring these hypothetical scenarios, we improve our understanding of, and methods for, modelling global biodiveristy responses to climate change.</p>
+<p>Check out our preprint:</p>
 <p>Keggin, T., <em>et al.</em> (2026). <a href="https://doi.org/10.64898/2026.03.03.707980">Unexpected global biodiversity responses to climate change arise from complex adaptation, seascape, and dispersal dynamics</a>. (p.&nbsp;2026.03.03.707980). bioRxiv.</p>
 <section id="the-team" class="level3">
 <h3 class="anchored" data-anchor-id="the-team">The Team</h3>
-<p>Thomas Keggin<br>
-Alexander Skeels<br>
-Oskar Hagen<br>
-Carlos Melián<br>
-Conor Waldock</p>
-</section>
-<section id="glossary" class="level3">
-<h3 class="anchored" data-anchor-id="glossary">Glossary</h3>
-<p><strong><em>Local adaptation</em></strong>: the complex phenomenon where species change to become more suited to (in this case) their environment.</p>
-<p><strong><em>Dispersal</em></strong>: the movement of species across their environment.</p>
-<p><em><strong>Gene flow</strong>:</em> the exchange of genetic material between populations.</p>
+<p><strong>Thomas Keggin</strong>; <em>EAWAG, Switzerland</em><br>
+<strong>Alexander Skeels</strong>; <em>Australian National University, Australia</em><br>
+<strong>Oskar Hagen</strong>; <em>Goethe University Frankfurt and Senckenberg Biodiversity and Climate Research Centre, Germany</em><br>
+<strong>Carlos Melián</strong>; <em>EAWAG, Switzerland</em><br>
+<strong>Conor Waldock</strong>; <em>Trinity College Dublin, Ireland</em></p>
 </section>
 </section>
 <section id="the-emergence-of-biodiveristy" class="level2 content-bubble">
@@ -215,25 +219,33 @@ Conor Waldock</p>
 <p>Keggin, T., <em>et al.</em> (2023). <a href="https://doi.org/10.1186/s12915-023-01771-3">Diversity across organisational scale emerges through dispersal ability and speciation dynamics in tropical fish.</a> BMC Biology, 21(1), 282.</p>
 <section id="the-team-1" class="level3">
 <h3 class="anchored" data-anchor-id="the-team-1">The Team</h3>
-<p>Thomas Keggin<br>
-Conor Waldock<br>
-Alexander Skeels<br>
-Oskar Hagen<br>
-Camille Albouy<br>
-Stephanie Manel<br>
-Loïc Pellissier</p>
+<p><strong>Thomas Keggin</strong>; <em>ETH Zurich and WSL, Switzerland</em><br>
+<strong>Conor Waldock</strong>; <em>ETH Zurich and WSL, Switzerland</em><br>
+<strong>Alexander Skeels</strong>; <em>ETH Zurich and WSL, Switzerland</em><br>
+<strong>Oskar Hagen</strong>; <em>ETH Zurich and WSL, Switzerland</em><br>
+<strong>Camille Albouy</strong>; <em>ETH Zurich and WSL, Switzerland</em><br>
+<strong>Stephanie Manel</strong>; <em>EPHE and CEFE/CNRS, France</em><br>
+<strong>Loïc Pellissier</strong>; <em>ETH Zurich and WSL, Switzerland</em></p>
 </section>
-<section id="glossary-1" class="level3">
-<h3 class="anchored" data-anchor-id="glossary-1">Glossary</h3>
+<section id="glossary" class="level3">
+<h3 class="anchored" data-anchor-id="glossary">Glossary</h3>
 <p><strong><em>Diversity</em></strong>: variation in how many, how different, or how regular biological entities are. There are many ways to measure it! Commonly, the number of species, or species richness.</p>
 <p><strong><em>Genetic architecture</em></strong>: how DNA is stored and used within a creature. This is extremely variable across the tree of life and has huge impacts on how living things have survived and changed through the history of life.</p>
 <p><strong><em>Speciation</em></strong>: the complex phenomenon where some individuals within a species are no longer able to successfully reproduce with the rest, forming a their own isolated group, or species.</p>
 </section>
 </section>
+<section id="references" class="level2">
 
 
 
-</main> <!-- /main -->
+
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-calvin2023" class="csl-entry" role="listitem">
+Calvin, Katherine, Dipak Dasgupta, Gerhard Krinner, et al. 2023. <em>IPCC, 2023: Climate Change 2023: Synthesis Report. Contribution of Working Groups i, II and III to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change [Core Writing Team, h. Lee and j. Romero (Eds.)]. IPCC, Geneva, Switzerland.</em> <a href="https://doi.org/10.59327/IPCC/AR6-9789291691647">https://doi.org/10.59327/IPCC/AR6-9789291691647</a>.
+</div>
+</div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
