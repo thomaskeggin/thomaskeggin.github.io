@@ -6,7 +6,7 @@ project:
 
 website:
   title: "Thomas Keggin"  
-  favicon: images/favicon.png
+  favicon: images/favicon.png?v=2
   navbar:
     right:
       - href: index.qmd
