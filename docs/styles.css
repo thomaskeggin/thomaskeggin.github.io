@@ -26,3 +26,31 @@
   height: auto;
   border-radius: 12px;
 }
+
+/* Rounded CV bubble */
+.cv-bubble {
+  background-color: #e4f0f3;
+  border: 1px solid #b4d5df;
+  border-radius: 24px;
+  padding: 24px;
+  margin: 24px 0;
+  color: #20566b;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Centre headings inside the bubble */
+.cv-bubble h1,
+.cv-bubble h2,
+.cv-bubble h3,
+.cv-bubble h4 {
+  text-align: left;
+  margin-top: 0;
+  color: #20566b;
+}
+
+/* Images inside the bubble */
+.cv-bubble img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}

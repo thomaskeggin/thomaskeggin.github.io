@@ -17,6 +17,7 @@ about:
       href: files/Thomas_Keggin_CV.pdf
 ---
 
+::: cv-bubble
 ## Education
 
 ### Doctor of Science
@@ -40,6 +41,9 @@ United Kingdom
 Durham University\
 United Kingdom\
 
+:::
+
+::: cv-bubble
 ## Experience
 
 ### Postdoctoral Researcher
@@ -104,3 +108,5 @@ Kuwait
 
 Durham University\
 United Kingdom
+
+:::
